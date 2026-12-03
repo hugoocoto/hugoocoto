@@ -1,6 +1,6 @@
 ### Hello fellas and ladies,
 
-My name is Hugo Coto, and I'm a hands-on programmer in the AI era. 
+My name is Hugo Coto, and I'm a normal guy that writes code for fun. 
 Here you will find everything except a paywall. Feel free to steal 
 all my work.
 
